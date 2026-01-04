@@ -1,8 +1,8 @@
 ---
 
-## 📽️ FlickFlow
+## 📽️ MovieFlow
 
-**FlickFlow** is a sleek, responsive movie discovery app powered by the TMDb API and Appwrite. It helps users find movies and TV shows they’ll love — fast. With smart filters, cinematic UI, and dynamic routing, FlickFlow delivers a seamless browsing experience for film fans.
+ is a sleek, responsive movie discovery app powered by the TMDb API and Appwrite. It helps users find movies and TV shows they’ll love — fast. With smart filters, cinematic UI, and dynamic routing, FlickFlow delivers a seamless browsing experience for film fans.
 
 ---
 
@@ -40,13 +40,6 @@ npm install
 
 ### 🧪 Environment Setup
 
-Create a `.env` file in the root directory:
-
-```env
-VITE_TMDB_API_KEY=your_tmdb_v4_bearer_token
-VITE_APPWRITE_ENDPOINT=https://your-appwrite-endpoint.com/v1
-VITE_APPWRITE_PROJECT_ID=your_project_id
-```
 
 ---
 
